@@ -1,0 +1,15 @@
+p{
+    font-family: 'M PLUS 1p';font-size: 22px;
+}
+button{
+    font-family: 'M PLUS 1p';font-size: 22px;
+}
+.Hiragana{
+    color: white;
+    background-color: black;
+}
+
+.Hiragana:hover{
+    color: black;
+    background-color: white;
+}
